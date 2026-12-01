@@ -89,20 +89,16 @@ const exitApp = () => {
 ## 6. Hình ảnh minh chứng
 
 ### Giao diện chính
+![Giao diện chính](giaodien.png.webp)
 
-![Giao diện AlertApp](images/giaodien.png)
+### Lưu thông tin
+![Lưu thông tin](luuthongtin.png.webp)
 
-### Chức năng lưu thông tin
+### Xóa dữ liệu
+![Xóa dữ liệu](xoadulieu.png.webp)
 
-![Lưu thông tin](images/luuthongtin.png)
-
-### Chức năng xóa dữ liệu
-
-![Xóa dữ liệu](images/xoadulieu.png)
-
-### Chức năng thoát
-
-![Thoát](images/thoat.png)
+### Thoát ứng dụng
+![Thoát](thoat.png.webp)
 
 ## 7. Kết luận
 
